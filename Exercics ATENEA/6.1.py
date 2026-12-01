@@ -3,7 +3,7 @@ P6.1 Sigui el problema de valor inicial
 y′ = t^2 / (y − 1)  1 ≤ t ≤ 2
 y(1) = 3
 (a) Apliqueu el mètode d’Euler amb passos h = 1/4 h = 1/8 i h = 1/16
-per aproximar el valorde y(2).
+per aproximar el valor de y(2).
 (b) Compareu els resultats amb la solució exacta, sabent que la solució
 analítica és y(t) = 1 + root(2/3*(t^3 + 5).
 (c) Feu una gràfica amb les tres aproximacions i la solució exacta.
