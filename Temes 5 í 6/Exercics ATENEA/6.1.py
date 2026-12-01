@@ -17,7 +17,7 @@ def euler(f, t0, tf, y0, h):
     t = np.zeros(N+1)
     y = np.zeros(N+1)
 
-    t[0] = t0 #CONDICIÓ INICIAL
+    t[0] = t0 #CONDICIÓ
     y[0] = y0 #CONDICIÓ INICIAL
 
     for i in range(0,N):
@@ -25,6 +25,7 @@ def euler(f, t0, tf, y0, h):
         t[i+1] = t[i] + h
 
     return t, y
+
 def f(t,y):
         return t**2/(y-1)
 def y_exacte(t):
